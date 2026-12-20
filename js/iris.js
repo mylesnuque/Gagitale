@@ -1,0 +1,1 @@
+"use strict";if(document.documentElement.classList.contains('iris-incoming')){const iris=document.querySelector('#iris-transition');requestAnimationFrame(()=>requestAnimationFrame(()=>{iris.classList.add('opening');setTimeout(()=>{document.documentElement.classList.remove('iris-incoming');history.replaceState(null,'',location.pathname+location.search);},1025);}));}
