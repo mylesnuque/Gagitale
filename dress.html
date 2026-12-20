@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dress Up | Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="home.html">✿ Gagitale</a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" >Home</a>
+                <a href="dates.html">Dates</a>
+                <a href="memories.html" >Memories</a>
+                <a href="dress.html" aria-current="page">Dress Up</a>
+                    <a href="relax.html">Relax</a>
+                    <a href="gagitale.html">Gagitale</a>
+                </nav>
+        </header>
+        <!-- Main page content -->
+        <main>
+    <section class="page-title"><p class="eyebrow">Island mini game</p><h1>Little Island Wardrobe ♡</h1><p>Pick from the rendered outfit combinations!</p></section>
+    <section class="dress-game panel" id="dress-game">
+        <div class="dress-stage"><div class="dress-art" id="dress-art" data-person="girl"><img class="wardrobe-model" id="wardrobe-model" src="images/wardrobe/rendered/base.webp" alt="Girl villager wearing a rendered outfit"></div><p id="dress-result" aria-live="polite">Choose an outfit!</p></div>
+        <div class="dress-controls"><h2>Change your look</h2>
+            <label for="dress-person">Character</label><select id="dress-person"><option value="girl">Girl villager</option><option value="boy">Boy villager</option></select>
+            <h3>Tops</h3><div class="wardrobe-options" role="group" aria-label="top"><button type="button" class="wardrobe-item" data-kind="top" data-item="base" aria-pressed="false"><span class="default-icon">↻</span><span>Default top</span></button><button type="button" class="wardrobe-item" data-kind="top" data-item="dolly" aria-pressed="false"><img src="images/wardrobe/dolly.webp" alt=""><span>Pink Dolly Shirt</span></button><button type="button" class="wardrobe-item" data-kind="top" data-item="pompom" aria-pressed="false"><img src="images/wardrobe/pompom.webp" alt=""><span>Pompompurin Tee</span></button><button type="button" class="wardrobe-item" data-kind="top" data-item="kitty" aria-pressed="false"><img src="images/wardrobe/kitty.webp" alt=""><span>Hello Kitty Tee</span></button><button type="button" class="wardrobe-item" data-kind="top" data-item="cinnamoroll" aria-pressed="false"><img src="images/wardrobe/cinnamoroll.webp" alt=""><span>Cinnamoroll Puffy Blouse</span></button><button type="button" class="wardrobe-item" data-kind="top" data-item="camo" aria-pressed="false"><img src="images/wardrobe/camo.webp" alt=""><span>Brown Camo Tee</span></button></div><h3>Bottoms</h3><div class="wardrobe-options" role="group" aria-label="bottom"><button type="button" class="wardrobe-item" data-kind="bottom" data-item="base" aria-pressed="false"><span class="default-icon">↻</span><span>Default shorts</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="pants" aria-pressed="false"><img src="images/wardrobe/pants.webp" alt=""><span>Black School Pants</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="frilly" aria-pressed="false"><img src="images/wardrobe/frilly.webp" alt=""><span>Gray Frilly Skirt</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="pleather" aria-pressed="false"><img src="images/wardrobe/pleather.webp" alt=""><span>White Cut-Pleather Skirt</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="lace" aria-pressed="false"><img src="images/wardrobe/lace.webp" alt=""><span>White Buttoned Lace Skirt</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="denim" aria-pressed="false"><img src="images/wardrobe/denim.webp" alt=""><span>Navy Denim Painter’s Pants</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="gingham" aria-pressed="false"><img src="images/wardrobe/gingham.webp" alt=""><span>Gray Gingham Picnic Skirt</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="cutoffs" aria-pressed="false"><img src="images/wardrobe/cutoffs.webp" alt=""><span>Blue Denim Cutoffs</span></button><button type="button" class="wardrobe-item" data-kind="bottom" data-item="checkered" aria-pressed="false"><img src="images/wardrobe/checkered.webp" alt=""><span>Checkered School Skirt</span></button></div>
+            <h3>Dresses</h3><div class="wardrobe-options" role="group" aria-label="dress"><button type="button" class="wardrobe-item" data-kind="dress" data-item="base" aria-pressed="false"><span class="default-icon">↻</span><span>No dress</span></button><button type="button" class="wardrobe-item" data-kind="dress" data-item="pintuck" aria-pressed="false"><img src="images/wardrobe/pintuck.webp" alt=""><span>Pink Pintuck-Pleated Dress</span></button><button type="button" class="wardrobe-item" data-kind="dress" data-item="melody" aria-pressed="false"><img src="images/wardrobe/melody.webp" alt=""><span>My Melody Dress</span></button><button type="button" class="wardrobe-item" data-kind="dress" data-item="princess" aria-pressed="false"><img src="images/wardrobe/princess.webp" alt=""><span>Pink Mermaid Princess Dress</span></button><button type="button" class="wardrobe-item" data-kind="dress" data-item="fishy" aria-pressed="false"><img src="images/wardrobe/fishy.webp" alt=""><span>Pink Mermaid Fishy Dress</span></button></div>
+            <div class="dress-actions"><button type="button" id="dress-random">✦ Surprise me</button><button type="button" id="dress-save">♡ Save outfit</button><button type="button" id="dress-reset">↻ Reset</button></div>
+        </div>
+    </section>
+</main>
+
+        <!-- Site footer -->
+        <footer>Made with love • Gagitale ♡</footer>
+        <!-- Audio player -->
+        <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+        <button id="music-toggle" type="button">♫ Play music</button>
+    </body>
+</html>

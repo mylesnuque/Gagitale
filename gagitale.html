@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="home.html">✿ Gagitale</a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" >Home</a>
+                <a href="dates.html">Dates</a>
+                <a href="memories.html" >Memories</a>
+                <a href="dress.html">Dress Up</a>
+                    <a href="relax.html">Relax</a>
+                    <a href="gagitale.html" aria-current="page">Gagitale</a>
+                </nav>
+        </header>
+        <!-- Main page content -->
+        <main class="gagitale-page">
+    <section class="page-title">
+        <h1>Gagitale <span>♡</span></h1>
+        <p>Open the scrapbook and flip through the memories.</p>
+    </section>
+    <section class="gagitale-book" aria-label="Gagitale scrapbook">
+        <div class="gagitale-stage" id="gagitale-stage" tabindex="0" aria-label="Scrapbook page; scroll or swipe to turn pages">
+            <figure class="gagitale-paper"><img id="gagitale-photo" src="images/gagitale/IMG_5661.JPG" alt="Gagitale photo 1" width="1920" height="1080" draggable="false"></figure>
+            <figure class="gagitale-paper gagitale-turn" id="gagitale-turn" aria-hidden="true" hidden><img id="gagitale-turn-photo" alt="" width="1920" height="1080" draggable="false"></figure>
+            <button type="button" class="gagitale-cover" id="gagitale-cover" aria-expanded="false" aria-controls="gagitale-reader" aria-label="Open Gagitale scrapbook">
+                <span class="gagitale-cover-title"><span class="book-heart" aria-hidden="true">♡</span><strong>Gagitale</strong><span class="book-open-label">Click to open →</span></span>
+                <span class="gagitale-cover-photo" aria-hidden="true"><img src="images/gagitale/IMG_5661.JPG" alt="" width="1920" height="1080" draggable="false"></span>
+            </button>
+        </div>
+        <div id="gagitale-reader" hidden>
+            <div class="gagitale-controls">
+                <button type="button" id="gagitale-prev" disabled>← Previous</button>
+                <span id="gagitale-counter" aria-live="polite">Page 1 / 30</span>
+                <button type="button" id="gagitale-next">Next →</button>
+            </div>
+            <div class="gagitale-thumbs" id="gagitale-thumbs" aria-label="Choose a photo">
+            <button class="gagitale-thumb" type="button" data-photo="0" aria-label="Go to photo 1" aria-current="true"><img src="images/gagitale/IMG_5661.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="1" aria-label="Go to photo 2"><img src="images/gagitale/IMG_5662.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="2" aria-label="Go to photo 3"><img src="images/gagitale/IMG_5663.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="3" aria-label="Go to photo 4"><img src="images/gagitale/IMG_5664.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="4" aria-label="Go to photo 5"><img src="images/gagitale/IMG_5665.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="5" aria-label="Go to photo 6"><img src="images/gagitale/IMG_5666.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="6" aria-label="Go to photo 7"><img src="images/gagitale/IMG_5667.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="7" aria-label="Go to photo 8"><img src="images/gagitale/IMG_5668.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="8" aria-label="Go to photo 9"><img src="images/gagitale/IMG_5669.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="9" aria-label="Go to photo 10"><img src="images/gagitale/IMG_5670.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="10" aria-label="Go to photo 11"><img src="images/gagitale/IMG_5671.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="11" aria-label="Go to photo 12"><img src="images/gagitale/IMG_5672.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="12" aria-label="Go to photo 13"><img src="images/gagitale/IMG_5673.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="13" aria-label="Go to photo 14"><img src="images/gagitale/IMG_5674.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="14" aria-label="Go to photo 15"><img src="images/gagitale/IMG_5675.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="15" aria-label="Go to photo 16"><img src="images/gagitale/IMG_5676.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="16" aria-label="Go to photo 17"><img src="images/gagitale/IMG_5677.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="17" aria-label="Go to photo 18"><img src="images/gagitale/IMG_5678.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="18" aria-label="Go to photo 19"><img src="images/gagitale/IMG_5679.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="19" aria-label="Go to photo 20"><img src="images/gagitale/IMG_5680.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="20" aria-label="Go to photo 21"><img src="images/gagitale/IMG_5681.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="21" aria-label="Go to photo 22"><img src="images/gagitale/IMG_5682.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="22" aria-label="Go to photo 23"><img src="images/gagitale/IMG_5683.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="23" aria-label="Go to photo 24"><img src="images/gagitale/IMG_5684.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="24" aria-label="Go to photo 25"><img src="images/gagitale/IMG_5685.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="25" aria-label="Go to photo 26"><img src="images/gagitale/IMG_5686.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="26" aria-label="Go to photo 27"><img src="images/gagitale/IMG_5687.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="27" aria-label="Go to photo 28"><img src="images/gagitale/IMG_5688.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="28" aria-label="Go to photo 29"><img src="images/gagitale/IMG_5689.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+            <button class="gagitale-thumb" type="button" data-photo="29" aria-label="Go to photo 30"><img src="images/gagitale/IMG_5690.JPG" alt="" width="1920" height="1080" loading="lazy" decoding="async" draggable="false"></button>
+        </div>
+            <div class="gagitale-bottom"><p>Scroll, swipe or select a photo to turn the page.</p><button type="button" class="gagitale-close" id="gagitale-close">Close scrapbook</button></div>
+        </div>
+    </section>
+</main>
+
+
+        <!-- Site footer -->
+        <footer>Made with love • Gagitale ♡</footer>
+        <!-- Audio player -->
+        <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+        <button id="music-toggle" type="button">♫ Play music</button>
+    </body>
+</html>

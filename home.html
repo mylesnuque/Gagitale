@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Home | Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/iris.css">
+        <link rel="stylesheet" href="css/loading-overlay.css">
+        <script>if(location.hash==="#loading"){document.documentElement.classList.add("loading-incoming");}else if(location.hash==="#welcome"){document.documentElement.classList.add("iris-incoming");}</script>
+        <script src="js/loading-overlay.js" defer></script>
+        <script src="js/iris.js" defer></script>
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Loading screen -->
+        <section id="loading-overlay" aria-label="Loading our memories" hidden>
+            <img id="loading-island" src="images/loading-island.gif" alt="" aria-hidden="true">
+            <div class="loading-card">
+                <p class="loading-eyebrow">Gagitale</p>
+                <h2>Loading our memories</h2>
+                <div class="loading-hearts" aria-hidden="true"><span>♥ ♥ ♥ ♥ ♥</span><span id="loading-fill">♥ ♥ ♥ ♥ ♥</span></div>
+                <div class="loading-track" id="loading-progress" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div id="loading-bar"></div>
+                </div>
+                <p id="loading-percent">0%</p>
+                <p>A little adventure awaits…</p>
+            </div>
+        </section>
+        <div id="loading-iris" aria-hidden="true"></div>
+        <div id="iris-transition" class="iris-transition iris-arrival" aria-hidden="true"></div>
+        <div class="site-shell">
+            <!-- Site header and navigation -->
+            <header>
+                <a class="brand" href="home.html">✿ Gagitale</a>
+                <nav aria-label="Main navigation">
+                    <a href="home.html" aria-current=page>Home</a>
+                    <a href="dates.html" >Dates</a>
+                    <a href="memories.html" >Memories</a>
+                    <a href="dress.html">Dress Up</a>
+                    <a href="relax.html">Relax</a>
+                    <a href="gagitale.html">Gagitale</a>
+                </nav>
+            </header>
+            <!-- Main page content -->
+            <main>
+                <!-- Anniversary hero -->
+                <section class="hero">
+                    <div>
+                        <p class="eyebrow">A little island of our own</p>
+                        <h1>Happy<br>Anniversary<span> ♡</span></h1>
+                        <p class="intro">Here's to the little moments, the big adventures, and all the memories still waiting for us.</p>
+                        <a class="button" href="memories.html">Explore our memories →</a>
+                    </div>
+                    <div class="hero-photo"><img src="images/memory-1.png" alt="Two illustrated characters together in a flower garden"><span class="sticker">better together ✿</span></div>
+                </section>
+                <!-- Interactive character guide -->
+                <section class="guide panel" id="island-guide" aria-labelledby="guide-title">
+                    <p class="eyebrow">✿ Island tour</p>
+                    <h2 id="guide-title">Explore with our little characters</h2>
+                    <div class="guide-stage">
+                        <button class="villager" id="boy" aria-label="Talk to the boy"><img id="boy-image" src="images/boy-wave.png" alt="Boy character waving"><span>Tap to talk</span></button>
+                        <div class="thought" id="thought">
+                            <p id="guide-text" aria-live="polite"></p>
+                            <img id="guide-photo" hidden alt="">
+                            <a class="button" id="guide-link" hidden></a>
+                        </div>
+                        <button class="villager" id="girl" aria-label="Talk to the girl"><img id="girl-image" src="images/girl-wave.png" alt="Girl character waving"><span>Tap to talk</span></button>
+                    </div>
+                    <div class="guide-controls">
+                        <button id="guide-back">← Back</button>
+                        <span id="guide-progress"></span>
+                        <button id="guide-next">Next →</button>
+                    </div>
+                </section>
+                <!-- Anniversary date and counter -->
+                <section class="panel centered">
+                    <p class="eyebrow">Every day is a little adventure</p>
+                    <h2>Our story, one day at a time</h2>
+                    <p>Set our anniversary date to start the counter.</p>
+                    <label for="anniversary">Our special date</label>
+                    <div class="date-controls">
+                        <input id="anniversary" type="date">
+                        <button id="save-date">Save date</button>
+                    </div>
+                    <div id="counter" class="counter" aria-live="polite">♡</div>
+                    <p id="counter-label">Our days together</p>
+                </section>
+                <section class="two">
+                    <a class="tile" href="dates.html"><span>☕</span><h2>Our dates</h2><p>Plan little adventures and keep track of special days.</p></a>
+                    <a class="tile" href="memories.html"><span>✿</span><h2>Our memories</h2><p>A scrapbook of our favourite moments.</p></a>
+                </section>
+            </main>
+            <!-- Site footer -->
+            <footer>Made with love • Gagitale ♡</footer>
+            <!-- Audio player -->
+            <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+            <button id="music-toggle" type="button" aria-label="Play background music">♫ Play music</button>
+        </div>
+    </body>
+</html>

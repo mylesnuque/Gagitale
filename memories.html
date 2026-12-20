@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Memories | Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="home.html">✿ Gagitale</a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" >Home</a>
+                <a href="dates.html" >Dates</a>
+                <a href="memories.html" aria-current=page>Memories</a>
+                <a href="dress.html">Dress Up</a>
+                    <a href="relax.html">Relax</a>
+                    <a href="gagitale.html">Gagitale</a>
+                </nav>
+        </header>
+        <!-- Main page content -->
+        <main>
+            <!-- Page introduction -->
+            <section class="page-title">
+                <p class="eyebrow">The little things</p>
+                <h1>Our memories ✿</h1>
+                <p>Choose an album, then tap each gift to reveal a photo!</p>
+            </section>
+            <!-- Interactive character guide -->
+            <section class="guide panel" id="island-guide" aria-labelledby="guide-title">
+                <p class="eyebrow">✿ Island tour</p>
+                <h2 id="guide-title">Explore with our little characters</h2>
+                <div class="guide-stage">
+                    <button class="villager" id="boy" aria-label="Talk to the boy"><img id="boy-image" src="images/boy-wave.png" alt="Boy character waving"><span>Tap to talk</span></button>
+                    <div class="thought" id="thought">
+                        <p id="guide-text" aria-live="polite"></p>
+                        <img id="guide-photo" hidden alt="">
+                        <a class="button" id="guide-link" hidden></a>
+                    </div>
+                    <button class="villager" id="girl" aria-label="Talk to the girl"><img id="girl-image" src="images/girl-wave.png" alt="Girl character waving"><span>Tap to talk</span></button>
+                </div>
+                <div class="guide-controls">
+                    <button id="guide-back">← Back</button>
+                    <span id="guide-progress"></span>
+                    <button id="guide-next">Next →</button>
+                </div>
+            </section>
+            <p class="reveal-progress" aria-live="polite">0 of 52 memories revealed ♡</p>
+            <div class="memory-reset-row">
+                <button id="reset-memories" type="button">↻ Reset memories</button>
+            </div>
+            <!-- Memory albums and photo cards -->
+            <section class="memory-picker" id="memory-picker" aria-label="Choose an album" hidden>
+                <div class="memory-picker-header"><h2>Memory albums ♡</h2><p>Swipe through the albums and tap one to open it.</p></div>
+                <div class="memory-track" id="memory-track" tabindex="0" aria-label="Album carousel">
+                    <button type="button" class="album-card" data-tone="lavender" aria-controls="bridgerton-album"><span class="album-card-icon" aria-hidden="true">🕯️</span><span class="album-card-title">Bridgerton Candle Light</span><span class="album-card-count">4 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="blue" aria-controls="oregon-album"><span class="album-card-icon" aria-hidden="true">🚗</span><span class="album-card-title">Oregon Road Trip</span><span class="album-card-count">5 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="peach" aria-controls="halloween-album"><span class="album-card-icon" aria-hidden="true">🎃</span><span class="album-card-title">Halloween Costumes</span><span class="album-card-count">4 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="sage" aria-controls="garden-album"><span class="album-card-icon" aria-hidden="true">🌷</span><span class="album-card-title">Garden</span><span class="album-card-count">6 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="pink" aria-controls="selfie-album"><span class="album-card-icon" aria-hidden="true">♡</span><span class="album-card-title">Cozy Moments</span><span class="album-card-count">6 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="lavender" aria-controls="record-album"><span class="album-card-icon" aria-hidden="true">♫</span><span class="album-card-title">Thrifting Adventure</span><span class="album-card-count">6 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="peach" aria-controls="kaon-ta-album"><span class="album-card-icon" aria-hidden="true">🍽️</span><span class="album-card-title">Kaon Ta</span><span class="album-card-count">4 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="blue" aria-controls="white-pass-album"><span class="album-card-icon" aria-hidden="true">⛷️</span><span class="album-card-title">White Pass Ski Trip</span><span class="album-card-count">3 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="sage" aria-controls="hikes-album"><span class="album-card-icon" aria-hidden="true">🥾</span><span class="album-card-title">Hikes</span><span class="album-card-count">1 photo</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="pink" aria-controls="skagit-raceway-album"><span class="album-card-icon" aria-hidden="true">🏁</span><span class="album-card-title">Skagit Raceway</span><span class="album-card-count">4 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="peach" aria-controls="leavenworth-album"><span class="album-card-icon" aria-hidden="true">🏔️</span><span class="album-card-title">Leavenworth</span><span class="album-card-count">6 photos</span><span class="album-card-open">Open album →</span></button>
+                    <button type="button" class="album-card" data-tone="pink" aria-controls="flowers-album"><span class="album-card-icon" aria-hidden="true">🌸</span><span class="album-card-title">Flowers</span><span class="album-card-count">3 photos</span><span class="album-card-open">Open album →</span></button>
+                </div>
+                <div class="memory-picker-controls">
+                    <button type="button" id="memory-album-prev" aria-label="Previous album">← Previous</button>
+                    <span id="memory-album-count" aria-live="polite">1 / 12</span>
+                    <button type="button" id="memory-album-next" aria-label="Next album">Next →</button>
+                </div>
+            </section>
+            <button type="button" class="memory-album-back" id="memory-back" hidden>← All albums</button>
+            <div class="album-list">
+                <!-- Bridgerton Candle Light album -->
+                <details class="memory-album" id="bridgerton-album">
+                    <summary><span class="album-icon">🕯️</span><span><strong>Bridgerton Candle Light</strong><small>4 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Bridgerton Candle Light">
+                        <button class="photo" data-index="6"><img src="images/memory-7.png" alt="Candlelight evening" loading="lazy"><span>Bridgerton Candle Light ♡</span></button>
+                        <button class="photo" data-index="7"><img src="images/memory-8.png" alt="A special evening together" loading="lazy"><span>Bebi's favorite date ♡</span></button>
+                        <button class="photo" data-index="45"><img src="images/memory-46.webp" alt="Artic Dome Stage" loading="lazy"><span>Artic Dome Stage ♡</span></button>
+                        <button class="photo" data-index="46"><img src="images/memory-47.webp" alt="Jahbee!" loading="lazy"><span>Jahbee! ♡</span></button>
+                    </section>
+                </details>
+                <!-- Oregon Road Trip album -->
+                <details class="memory-album" id="oregon-album">
+                    <summary><span class="album-icon">🚗</span><span><strong>Oregon Road Trip</strong><small>5 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Oregon Road Trip">
+                        <button class="photo" data-index="1"><img src="images/memory-2.png" alt="Cozy car moments" loading="lazy"><span>Bebi fall asleep in the car ♡</span></button>
+                        <button class="photo" data-index="9"><img src="images/memory-10.png" alt="Carver Café" loading="lazy"><span>Carver Café ♡</span></button>
+                    
+                        <button class="photo" data-index="18"><img src="images/memory-19.png" alt="Curio room adventure" loading="lazy"><span>Portland Freakybuttrue ♡</span></button>
+                        <button class="photo" data-index="19"><img src="images/memory-20.png" alt="Exploring the Peculiarium" loading="lazy"><span>Exploring the Peculiarium ♡</span></button>
+                        <button class="photo" data-index="35"><img src="images/memory-36.webp" alt="iok iot" loading="lazy"><span>iok iot ♡</span></button>
+                    </section>
+                </details>
+                <!-- Halloween Costumes album -->
+                <details class="memory-album" id="halloween-album">
+                    <summary><span class="album-icon">🎃</span><span><strong>Halloween Costumes</strong><small>4 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Halloween Costumes">
+                        <button class="photo" data-index="3"><img src="images/memory-4.png" alt="A playful moment" loading="lazy"><span>HAPPY HALLOWEEN ♡</span></button>
+                        <button class="photo" data-index="11"><img src="images/memory-12.png" alt="Halloween together" loading="lazy"><span>Franky and Robin ♡</span></button>
+                        <button class="photo" data-index="12"><img src="images/memory-13.png" alt="Halloween costume pose" loading="lazy"><span>Nicole Robin Fluer ♡</span></button>
+                        <button class="photo" data-index="13"><img src="images/memory-14.png" alt="Halloween celebration" loading="lazy"><span>SUUPPERR TOI ♡</span></button>
+                    </section>
+                </details>
+                <!-- Garden album -->
+                <details class="memory-album" id="garden-album">
+                    <summary><span class="album-icon">🌷</span><span><strong>Garden</strong><small>6 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Garden">
+                        <button class="photo" data-index="0"><img src="images/memory-1.png" alt="A little sunshine" loading="lazy"><span>Castle Rock Garden AirBnB ♡</span></button>
+                        <button class="photo" data-index="5"><img src="images/memory-6.png" alt="A garden memory" loading="lazy"><span>Kiss in the Garden ♡</span></button>
+                        <button class="photo" data-index="10"><img src="images/memory-11.png" alt="Garden path adventure" loading="lazy"><span>Evergreen Arboretum & Gardens ♡</span></button>
+                        <button class="photo" data-index="14"><img src="images/memory-15.png" alt="Sunny garden portrait" loading="lazy"><span>TOI ♡</span></button>
+                        <button class="photo" data-index="15"><img src="images/memory-16.png" alt="Garden pergola moments" loading="lazy"><span>KOI ♡</span></button>
+                        <button class="photo" data-index="16"><img src="images/memory-17.png" alt="Sunny parkside memories" loading="lazy"><span>Botanic Gardens ♡</span></button>
+                    </section>
+                </details>
+                <!-- Cozy Moments album -->
+                <details class="memory-album" id="selfie-album">
+                    <summary><span class="album-icon">♡</span><span><strong>Cozy Moments</strong><small>6 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Cozy Moments">
+                        <button class="photo" data-index="4"><img src="images/memory-5.png" alt="Our little selfie" loading="lazy"><span>Bebi home ♡</span></button>
+                        <button class="photo" data-index="21"><img src="images/memory-22.png" alt="Cozy sofa moment" loading="lazy"><span>Olympia Hilton Suite ♡</span></button>
+                        <button class="photo" data-index="24"><img src="images/memory-25.png" alt="Burger King cozy ride" loading="lazy"><span>Mommy and Bebi Snorlax♡</span></button>
+                        <button class="photo" data-index="25"><img src="images/memory-26.webp" alt="Cozy silly apron moment" loading="lazy"><span>Luto Dancy ♡</span></button>
+                        <button class="photo" data-index="40"><img src="images/memory-41.webp" alt="Woodstoi" loading="lazy"><span>Woodstoi ♡</span></button>
+                        <button class="photo" data-index="41"><img src="images/memory-42.webp" alt="Snoopkoi" loading="lazy"><span>Snoopkoi ♡</span></button>
+                    </section>
+                </details>
+                <!-- Thrifting Adventure album -->
+                <details class="memory-album" id="record-album">
+                    <summary><span class="album-icon">♫</span><span><strong>Thrifting Adventure</strong><small>6 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Thrifting Adventure">
+                        <button class="photo" data-index="8"><img src="images/memory-9.png" alt="Thrifting adventure" loading="lazy"><span>Record Basemen ♡</span></button>
+                        <button class="photo" data-index="26"><img src="images/memory-27.webp" alt="Kissy pose in the cozy boutique" loading="lazy"><span>Bebi kyute hat find ♡</span></button>
+                        <button class="photo" data-index="36"><img src="images/memory-37.webp" alt="Oregon Thift" loading="lazy"><span>Oregon Thift ♡</span></button>
+                        <button class="photo" data-index="42"><img src="images/memory-43.webp" alt="NES Finds" loading="lazy"><span>NES Finds ♡</span></button>
+                        <button class="photo" data-index="43"><img src="images/memory-44.webp" alt="Revolving Jean Store" loading="lazy"><span>Revolving Jean Store ♡</span></button>
+                        <button class="photo" data-index="44"><img src="images/memory-45.webp" alt="Demure toi hat" loading="lazy"><span>Demure toi hat ♡</span></button>
+                    </section>
+                </details>
+                <!-- Kaon Ta album -->
+                <details class="memory-album" id="kaon-ta-album">
+                    <summary><span class="album-icon">🍽️</span><span><strong>Kaon Ta</strong><small>4 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Kaon Ta">
+                        <button class="photo" data-index="17"><img src="images/memory-18.png" alt="Dinner together" loading="lazy"><span>CHE BOGS ♡</span></button>
+                        <button class="photo" data-index="20"><img src="images/memory-21.png" alt="Cozy skillet lunch" loading="lazy"><span>Korean Hot Stone lunch ♡</span></button>
+                        <button class="photo" data-index="27"><img src="images/memory-28.webp" alt="Seafood date selfie" loading="lazy"><span>Seafood boil Bag O' Crab ♡</span></button>
+                        <button class="photo" data-index="39"><img src="images/memory-40.webp" alt="Birthday Breakfast for bebi koi" loading="lazy"><span>Birthday Breakfast for bebi koi ♡</span></button>
+                    </section>
+                </details>
+                <!-- White Pass Ski Trip album -->
+                <details class="memory-album" id="white-pass-album">
+                    <summary><span class="album-icon">⛷️</span><span><strong>White Pass Ski Trip</strong><small>3 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="White Pass Ski Trip">
+                        <button class="photo" data-index="22"><img src="images/memory-23.png" alt="White Pass winter selfie" loading="lazy"><span>White Pass winter selfie ♡</span></button>
+                        <button class="photo" data-index="37"><img src="images/memory-38.webp" alt="Bebi skiiing!" loading="lazy"><span>Bebi skiiing! ♡</span></button>
+                        <button class="photo" data-index="38"><img src="images/memory-39.webp" alt="Whitfield Winter!" loading="lazy"><span>Whitfield Winter! ♡</span></button>
+                    </section>
+                </details>
+                <!-- Hikes album -->
+                <details class="memory-album" id="hikes-album">
+                    <summary><span class="album-icon">🥾</span><span><strong>Hikes</strong><small>1 photo</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Hikes">
+                        <button class="photo" data-index="23"><img src="images/memory-24.png" alt="Waterfall adventure" loading="lazy"><span>Franklin Falls adventure ♡</span></button>
+                    </section>
+                </details>
+                <!-- Skagit Raceway album -->
+                <details class="memory-album" id="skagit-raceway-album">
+                    <summary><span class="album-icon">🏁</span><span><strong>Skagit Raceway</strong><small>4 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Skagit Raceway">
+                        <button class="photo" data-index="28"><img src="images/memory-29.webp" alt="Bebi at the Raceway" loading="lazy"><span>Bebi at the Raceway ♡</span></button>
+                        <button class="photo" data-index="50"><img src="images/memory-51.webp" alt="SPRINTER" loading="lazy"><span>SPRINTER ♡</span></button>
+                        <button class="photo" data-index="51"><img src="images/memory-52.webp" alt="Skagit Raceway" loading="lazy"><span>Skagit Raceway ♡</span></button>
+                        <button class="photo" data-index="52"><img src="images/memory-53.webp" alt="VRROOOOOM" loading="lazy"><span>VRROOOOOM ♡</span></button>
+                    </section>
+                </details>
+                <!-- Leavenworth album -->
+                <details class="memory-album" id="leavenworth-album">
+                    <summary><span class="album-icon">🏔️</span><span><strong>Leavenworth</strong><small>6 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Leavenworth">
+                        <button class="photo" data-index="29"><img src="images/memory-30.webp" alt="Toi Candle" loading="lazy"><span>Toi Candle ♡</span></button>
+                        <button class="photo" data-index="30"><img src="images/memory-31.webp" alt="Koi Hot Ones" loading="lazy"><span>Koi Hot Ones ♡</span></button>
+                        <button class="photo" data-index="31"><img src="images/memory-32.webp" alt="Driving through the mountains" loading="lazy"><span>Driving through the mountains ♡</span></button>
+                        <button class="photo" data-index="32"><img src="images/memory-33.webp" alt="Antique Store" loading="lazy"><span>Antique Store ♡</span></button>
+                        <button class="photo" data-index="33"><img src="images/memory-34.webp" alt="Christmas Decor" loading="lazy"><span>Christmas Decor ♡</span></button>
+                        <button class="photo" data-index="34"><img src="images/memory-35.webp" alt="Passenger Princess" loading="lazy"><span>Passenger Princess ♡</span></button>
+                    </section>
+                </details>
+                <!-- Flowers album -->
+                <details class="memory-album" id="flowers-album">
+                    <summary><span class="album-icon">🌸</span><span><strong>Flowers</strong><small>3 photos</small></span><span class="album-arrow">⌄</span></summary>
+                    <section class="gallery" aria-label="Flowers">
+                        <button class="photo" data-index="47"><img src="images/memory-48.webp" alt="Wall of Flowers" loading="lazy"><span>Wall of Flowers ♡</span></button>
+                        <button class="photo" data-index="48"><img src="images/memory-49.webp" alt="Barbie Flowers" loading="lazy"><span>Barbie Flowers ♡</span></button>
+                        <button class="photo" data-index="49"><img src="images/memory-50.webp" alt="Pink Lillies" loading="lazy"><span>Pink Lillies ♡</span></button>
+                    </section>
+                </details>
+            </div>
+            <!-- Full-size photo viewer -->
+            <dialog id="lightbox">
+                <button class="close" aria-label="Close photo">×</button>
+                <img id="large-photo" alt="">
+                <p id="photo-caption"></p>
+                <div class="light-controls">
+                    <button id="prev">← Previous</button>
+                    <button id="next">Next →</button>
+                </div>
+            </dialog>
+        </main>
+        <!-- Site footer -->
+        <footer>Made with love • Gagitale ♡</footer>
+        <!-- Audio player -->
+        <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+        <button id="music-toggle" type="button">♫ Play music</button>
+    </body>
+</html>

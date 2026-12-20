@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dates | Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="home.html">✿ Gagitale</a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" >Home</a>
+                <a href="dates.html" aria-current=page>Dates</a>
+                <a href="memories.html" >Memories</a>
+                <a href="dress.html">Dress Up</a>
+                    <a href="relax.html">Relax</a>
+                    <a href="gagitale.html">Gagitale</a>
+                </nav>
+        </header>
+        <!-- Main page content -->
+        <main>
+            <!-- Page introduction -->
+            <section class="page-title">
+                <p class="eyebrow">Adventures together</p>
+                <h1>Our dates ♡</h1>
+                <p>Little plans, big smiles, and more memories to make.</p>
+            </section>
+            <!-- Interactive character guide -->
+            <section class="guide panel" id="island-guide" aria-labelledby="guide-title">
+                <p class="eyebrow">✿ Island tour</p>
+                <h2 id="guide-title">Explore with our little characters</h2>
+                <div class="guide-stage">
+                    <button class="villager" id="boy" aria-label="Talk to the boy"><img id="boy-image" src="images/boy-wave.png" alt="Boy character waving"><span>Tap to talk</span></button>
+                    <div class="thought" id="thought">
+                        <p id="guide-text" aria-live="polite"></p>
+                        <img id="guide-photo" hidden alt="">
+                        <a class="button" id="guide-link" hidden></a>
+                    </div>
+                    <button class="villager" id="girl" aria-label="Talk to the girl"><img id="girl-image" src="images/girl-wave.png" alt="Girl character waving"><span>Tap to talk</span></button>
+                </div>
+                <div class="guide-controls">
+                    <button id="guide-back">← Back</button>
+                    <span id="guide-progress"></span>
+                    <button id="guide-next">Next →</button>
+                </div>
+            </section>
+            <!-- Completed dates, organized to match the memory album carousel -->
+            <section class="date-memory-section" aria-labelledby="date-memory-title">
+                <h2 id="date-memory-title">Our adventures ♡</h2>
+                <div class="special-dates date-memory-grid">
+                <article class="tile date-memory-card date-feature" id="bridgerton">
+                    <div class="date-card-heading"><span aria-hidden="true">🕯️</span><h3>Bridgerton Candle Light show</h3></div>
+                    <div class="date-preview date-preview-feature">
+                        <figure><img src="images/memory-7.png" alt="Candlelight evening" loading="lazy" decoding="async"><figcaption>Candlelight evening</figcaption></figure>
+                        <figure><img src="images/memory-8.png" alt="A special evening together" loading="lazy" decoding="async"><figcaption>A special evening together</figcaption></figure>
+                        <figure><img src="images/memory-46.webp" alt="Artic Dome Stage" loading="lazy" decoding="async"><figcaption>Artic Dome Stage</figcaption></figure>
+                        <figure><img src="images/memory-47.webp" alt="Jahbee!" loading="lazy" decoding="async"><figcaption>Jahbee!</figcaption></figure>
+                    </div>
+                    <div class="date-card-footer"><small>4 photos</small><a class="button" href="memories.html#bridgerton-album" aria-label="Open Bridgerton Candle Light show album">Open album →</a></div>
+                </article>
+                <article class="tile date-memory-card" id="oregon">
+                    <div class="date-card-heading"><span aria-hidden="true">🚗</span><h3>Oregon Road Trip</h3></div>
+                    <div class="date-preview">
+                        <figure><img src="images/memory-2.png" alt="Cozy car moments" loading="lazy" decoding="async"></figure>
+                    </div>
+                    <div class="date-card-footer"><small>5 photos</small><a class="button" href="memories.html#oregon-album" aria-label="Open Oregon Road Trip album">Open album →</a></div>
+                </article>
+                <article class="tile date-memory-card" id="record-date">
+                    <div class="date-card-heading"><span aria-hidden="true">♫</span><h3>Thrifting Adventure</h3></div>
+                    <div class="date-preview">
+                        <figure><img src="images/memory-9.png" alt="Thrifting adventure" loading="lazy" decoding="async"></figure>
+                    </div>
+                    <div class="date-card-footer"><small>6 photos</small><a class="button" href="memories.html#record-album" aria-label="Open Thrifting Adventure album">Open album →</a></div>
+                </article>
+                <article class="tile date-memory-card" id="kaon-ta-date">
+                    <div class="date-card-heading"><span aria-hidden="true">🍽️</span><h3>Kaon Ta</h3></div>
+                    <div class="date-preview">
+                        <figure><img src="images/memory-18.png" alt="Dinner together" loading="lazy" decoding="async"></figure>
+                    </div>
+                    <div class="date-card-footer"><small>4 photos</small><a class="button" href="memories.html#kaon-ta-album" aria-label="Open Kaon Ta album">Open album →</a></div>
+                </article>
+                <article class="tile date-memory-card" id="skagit-raceway-date">
+                    <div class="date-card-heading"><span aria-hidden="true">🏁</span><h3>Skagit Raceway</h3></div>
+                    <div class="date-preview">
+                        <figure><img src="images/memory-29.webp" alt="Bebi at the Raceway" loading="lazy" decoding="async"></figure>
+                    </div>
+                    <div class="date-card-footer"><small>4 photos</small><a class="button" href="memories.html#skagit-raceway-album" aria-label="Open Skagit Raceway album">Open album →</a></div>
+                </article>
+                <article class="tile date-memory-card" id="leavenworth-date">
+                    <div class="date-card-heading"><span aria-hidden="true">🏔️</span><h3>Leavenworth</h3></div>
+                    <div class="date-preview">
+                        <figure><img src="images/memory-30.webp" alt="Toi Candle" loading="lazy" decoding="async"></figure>
+                    </div>
+                    <div class="date-card-footer"><small>6 photos</small><a class="button" href="memories.html#leavenworth-album" aria-label="Open Leavenworth album">Open album →</a></div>
+                </article>
+                </div>
+            </section>
+            <!-- Date planner -->
+            <section class="panel">
+                <h2>Our date planner</h2>
+                <p>Add a date idea or a special day to your list.</p>
+                <form id="date-form">
+                    <label for="date-name">Date idea</label>
+                    <input id="date-name" required maxlength="100" placeholder="e.g. Picnic in the park">
+                    <label for="date-day">When (optional)</label>
+                    <input id="date-day" type="date">
+                    <label for="date-location">Location (optional)</label>
+                    <input id="date-location" maxlength="200" placeholder="e.g. A favourite café">
+                    <label for="date-description">Description (optional)</label>
+                    <textarea id="date-description" rows="4" maxlength="1000" placeholder="What would you like to do?"></textarea>
+                    <button type="submit">Add to our list</button>
+                </form>
+                <ul id="date-list" class="date-list"></ul>
+                <p class="small">Plans are saved in this browser.</p>
+            </section>
+        </main>
+        <!-- Site footer -->
+        <footer>Made with love • Gagitale ♡</footer>
+        <!-- Audio player -->
+        <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+        <button id="music-toggle" type="button">♫ Play music</button>
+    </body>
+</html>

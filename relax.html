@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Relax | Gagitale</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+        <script src="js/guide.js" defer></script>
+        <link rel="stylesheet" href="css/music.css">
+        <script src="js/music.js" defer></script>
+        <link rel="stylesheet" href="css/relax.css">
+        <script src="js/relax.js" defer></script>
+        <link rel="stylesheet" href="css/gagitale.css">
+        <script src="js/gagitale.js" defer></script>
+        <script src="js/navigation.js" defer></script>
+        <link rel="stylesheet" href="css/wipe.css">
+        <link rel="stylesheet" href="css/dress.css">
+        <script src="js/dress.js" defer></script>
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="home.html">✿ Gagitale</a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" >Home</a>
+                <a href="dates.html">Dates</a>
+                <a href="memories.html" >Memories</a>
+                <a href="dress.html">Dress Up</a>
+                    <a href="relax.html" aria-current="page">Relax</a>
+                    <a href="gagitale.html">Gagitale</a>
+                </nav>
+        </header>
+        <!-- Main page content -->
+        <main class="relax-page">
+    <section class="page-title">
+        <h1>Relax <span>♡</span></h1>
+        <p>Pick a cozy spot, settle in, and enjoy the sounds.</p>
+    </section>
+    <section class="relax-panel panel" aria-labelledby="relax-scene-title">
+        <div class="relax-choices" role="group" aria-label="Choose a relaxing scene">
+            <button type="button" class="relax-choice" data-scene="tea" aria-pressed="false"><span aria-hidden="true">🍵</span> Tea Shop</button>
+            <button type="button" class="relax-choice" data-scene="greenhouse" aria-pressed="false"><span aria-hidden="true">🌿</span> Cozy Green House</button>
+            <button type="button" class="relax-choice" data-scene="rain" aria-pressed="false"><span aria-hidden="true">🌧️</span> Spring Rain</button>
+        </div>
+        <h2 id="relax-scene-title">Choose a scene</h2>
+        <div class="relax-stage">
+            <video id="relax-video" controls playsinline loop preload="metadata" hidden aria-label="Relaxation video"></video>
+            <div id="relax-empty">
+                <span id="relax-empty-icon" aria-hidden="true">✿</span>
+                <p id="relax-empty-text">Choose Tea Shop, Cozy Green House or Spring Rain to begin.</p>
+            </div>
+        </div>
+        <div id="relax-upload" hidden>
+            <label class="relax-file-label" for="relax-file">Choose your own video</label>
+            <input type="file" id="relax-file" accept="video/*,.mp4,.webm,.mov">
+            <p class="small" id="relax-path"></p>
+        </div>
+        <p id="relax-status" role="status" aria-live="polite"></p>
+    </section>
+</main>
+
+
+        <!-- Site footer -->
+        <footer>Made with love • Gagitale ♡</footer>
+        <!-- Audio player -->
+        <audio id="home-music" src="audio/home-music.mp3" preload="none" loop></audio>
+        <button id="music-toggle" type="button">♫ Play music</button>
+    </body>
+</html>
