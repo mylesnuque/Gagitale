@@ -1,0 +1,50 @@
+.dress-game{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:900px;margin:auto}.dress-stage{display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#b9e1f5 0 62%,#c8e8a6 62%);border-radius:25px;padding:16px;min-width:0}.dress-art{width:min(100%,350px)}.dress-art svg{display:block;width:100%;height:auto}.dress-stage p{background:#fff9e9;border-radius:24px;padding:8px 18px;font-weight:700;text-align:center}.dress-controls{display:grid;gap:8px;align-content:center}.dress-controls select{font:inherit;border:1px solid #cbd8bd;border-radius:14px;background:#fffaf0;color:#385044;padding:10px;width:100%}.dress-controls label{font-weight:700;font-size:14px}.dress-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.dress-actions button{font-size:14px;padding:10px 15px}.dress-actions button:nth-child(2){background:#ba7189}.dress-pop{animation:dress-pop .35s ease-out}@keyframes dress-pop{0%{transform:scale(.96)}65%{transform:scale(1.035)}100%{transform:scale(1)}}@media(max-width:700px){.dress-game{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.dress-pop{animation:none}}
+
+/* Photo-based paper doll wardrobe */
+.dress-game{max-width:1050px;align-items:start}.dress-stage{background:#f8eee5;position:sticky;top:105px}.dress-art{position:relative;width:min(100%,420px);aspect-ratio:3/4;overflow:hidden;border-radius:20px;background:#fff4e9}.wardrobe-model{display:block;width:100%;height:100%;object-fit:contain}.wardrobe-layer{position:absolute;object-fit:contain;pointer-events:none;display:block;left:50%;height:auto;transform:translateX(-50%)}.wardrobe-layer[hidden]{display:none}.wardrobe-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wardrobe-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#fffaf0;color:#385044;border:2px solid #e4e8db;border-radius:17px;padding:9px;font-size:13px;line-height:1.3;min-height:104px}.wardrobe-item img{width:74px;height:74px;object-fit:contain}.wardrobe-item[aria-pressed="true"]{background:#e4f1d8;border-color:#79a16d}.default-icon{font-size:32px}.dress-controls h3{margin:12px 0 0;font-size:17px}.wardrobe-item:hover img{transform:rotate(-7deg)}@media(max-width:700px){.dress-stage{position:static}.dress-art{max-width:320px}}
+
+
+/* Individually fitted, proportional clothing layers. */
+.wardrobe-top{z-index:2}.wardrobe-bottom{z-index:1}.wardrobe-dress{z-index:3}
+.dress-art[data-person="girl"] .wardrobe-top[data-item="dolly"]{width:27%;top:40.15%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-top[data-item="pompom"]{width:31%;top:40.75%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-top[data-item="kitty"]{width:31%;top:40.75%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-top[data-item="cinnamoroll"]{width:28%;top:40.11%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-top[data-item="camo"]{width:31%;top:40.64%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="pants"]{width:30%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="denim"]{width:30%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="frilly"]{width:31%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="pleather"]{width:29%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="lace"]{width:29%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="gingham"]{width:31%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="cutoffs"]{width:30%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-bottom[data-item="checkered"]{width:31%;top:58.80%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-dress[data-item="pintuck"]{width:36%;top:44.00%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-dress[data-item="melody"]{width:36%;top:44.00%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-dress[data-item="princess"]{width:39%;top:47.00%;left:50%;height:auto}
+.dress-art[data-person="girl"] .wardrobe-dress[data-item="fishy"]{width:32%;top:47.00%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-top[data-item="dolly"]{width:30%;top:44.89%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-top[data-item="pompom"]{width:35%;top:45.20%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-top[data-item="kitty"]{width:35%;top:45.20%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-top[data-item="cinnamoroll"]{width:31%;top:44.93%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-top[data-item="camo"]{width:35%;top:45.08%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="pants"]{width:33%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="denim"]{width:33%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="frilly"]{width:35%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="pleather"]{width:32%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="lace"]{width:32%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="gingham"]{width:35%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="cutoffs"]{width:33%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-bottom[data-item="checkered"]{width:35%;top:65.80%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-dress[data-item="pintuck"]{width:39%;top:47.00%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-dress[data-item="melody"]{width:39%;top:47.00%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-dress[data-item="princess"]{width:42%;top:50.00%;left:50%;height:auto}
+.dress-art[data-person="boy"] .wardrobe-dress[data-item="fishy"]{width:35%;top:50.00%;left:50%;height:auto}
+
+/* Matched full-canvas clothing overlays: never resize individual garments. */
+.dress-art[data-person="girl"] .wardrobe-layer.fitted-overlay { inset: 0; width: 100%; height: 100%; transform: none; object-fit: contain; }
+
+/* Full-character outfit gallery */
+.wardrobe-item[hidden]{display:none}.render-gallery{margin-top:18px}.render-gallery .wardrobe-item img{width:100%;height:145px;object-fit:contain}.render-gallery .wardrobe-item span{text-transform:capitalize}.wardrobe-item:disabled{opacity:.45;cursor:not-allowed}
+
+.wardrobe-options[hidden],.dress-controls h3[hidden]{display:none}.wardrobe-item:disabled{opacity:.42;cursor:not-allowed}.dress-art[data-person="boy"] .wardrobe-model{object-fit:contain}

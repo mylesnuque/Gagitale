@@ -1,0 +1,1 @@
+#page-wipe{position:fixed;inset:0;z-index:200000;pointer-events:none;background:#fff4d9;transform:translateX(-101%);will-change:transform;box-shadow:0 0 24px #0002}#page-wipe::after{content:"♥";position:absolute;inset:0;display:grid;place-items:center;font-size:54px;color:#e88da8}

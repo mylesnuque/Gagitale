@@ -1,0 +1,23 @@
+#loading-overlay[hidden]{display:none}
+html.loading-incoming #loading-overlay{display:grid}
+html.loading-incoming{overflow:hidden;background:#000}
+html.loading-incoming .site-shell{opacity:0;pointer-events:none}
+.site-shell{opacity:1;transition:opacity 260ms ease}
+#loading-overlay{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;isolation:isolate;background:#000;color:#fff8e8;text-align:center;overflow:hidden;clip-path:circle(150% at 50% 50%);transition:clip-path 950ms cubic-bezier(.65,0,.35,1)}
+#loading-overlay.iris-close{clip-path:circle(0% at 50% 50%)}
+#loading-island{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:clamp(105px,18vw,210px);height:auto;object-fit:contain;z-index:1;pointer-events:none;animation:island-bob 1.8s ease-in-out infinite}
+.loading-card{position:relative;z-index:2}
+@keyframes island-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){#loading-island{animation:none}}
+.loading-card{width:min(88vw,490px);padding:30px 18px;text-shadow:0 2px 8px #000}
+.loading-card h2{font-size:clamp(27px,5vw,42px)}
+.loading-eyebrow{letter-spacing:.25em;color:#bce3a5;font-size:11px;font-weight:800}
+.loading-hearts{position:relative;display:inline-block;white-space:nowrap;font-size:clamp(28px,7vw,48px);color:#59434f;--fill:0%}
+#loading-fill{position:absolute;inset:0;color:#ffa4bd;clip-path:inset(0 calc(100% - var(--fill)) 0 0)}
+.loading-track{height:10px;margin:16px auto 8px;border-radius:20px;background:#34302f;overflow:hidden;width:85%}
+#loading-bar{height:100%;width:0;background:linear-gradient(90deg,#f7b3c6,#ffdf9b,#bce3a5);border-radius:inherit}
+#loading-percent{font-weight:bold;font-variant-numeric:tabular-nums}
+#loading-iris{position:fixed;inset:0;z-index:100001;background:#000;pointer-events:none;visibility:hidden;clip-path:circle(150% at 50% 50%);transition:clip-path 950ms cubic-bezier(.65,0,.35,1)}
+#loading-iris.pre-open{visibility:visible;clip-path:circle(150% at 50% 50%)}
+#loading-iris.opening{visibility:visible;clip-path:circle(0% at 50% 50%)}
+@media(prefers-reduced-motion:reduce){#loading-overlay,#loading-iris,.site-shell{transition:none}}

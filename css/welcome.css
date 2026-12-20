@@ -1,0 +1,35 @@
+:root{--welcome-cream:#fff7eb;--welcome-cream-strong:#fff2dc;--welcome-peach:#ffd9c7;--welcome-pink:#f8cddd;--welcome-rose:#e6a7b5;--welcome-green:#dff1cc;--welcome-sage:#6b8d62;--welcome-sky:#abd9ff;--welcome-ink:#554632;--welcome-shadow:0 14px 40px rgba(73,59,37,.18),0 8px 0 rgba(175,149,106,.24);} 
+.welcome-page{min-height:100svh;background:linear-gradient(135deg,#ffe8ee,#fff9ec 50%,#e7f6da);overflow-x:hidden;color:var(--welcome-ink)}
+.intro-stage{position:relative;min-height:100svh;display:grid;place-items:center;max-width:none;padding:26px 16px;background:#111;color:#fff}
+.welcome-page .intro-stage{background:url('../images/island-plaza.jpg') center center / cover no-repeat;align-items:end;transition:opacity .7s ease,filter .7s ease;isolation:isolate}
+.welcome-page .intro-stage::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,246,227,.26),rgba(255,226,192,.16) 35%,rgba(255,241,213,.28) 100%);z-index:0;pointer-events:none}
+.intro-content{position:relative;z-index:1;width:min(100%,980px);text-align:center;padding:0 0 5vh;animation:arrive .8s cubic-bezier(.22,1,.36,1) both}
+.plaza-greeting{width:min(100%,610px);margin:auto;background:linear-gradient(180deg,rgba(255,251,241,.97),rgba(255,245,226,.95));color:var(--welcome-ink);border:3px solid rgba(255,255,255,.95);border-radius:40px;padding:26px 26px 22px;box-shadow:var(--welcome-shadow);backdrop-filter:blur(6px);transition:opacity .45s ease,transform .45s ease,filter .45s ease}
+.plaza-greeting h1{color:#4d7a59;margin:8px 0 12px;font-size:clamp(32px,5vw,50px);letter-spacing:-.02em}
+.plaza-greeting p{margin:0 auto;max-width:26ch;font-size:clamp(18px,2.6vw,22px);line-height:1.5;font-weight:700}
+.heart-line{display:block;margin-top:6px;color:#ba6a7f}
+.eyebrow{display:inline-block;margin:0 auto 8px;padding:8px 16px;border-radius:999px;background:rgba(255,229,198,.9);color:#8a6244;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;font-size:12px}
+.button,button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;transition:transform .25s ease,filter .25s ease,background-color .25s ease,box-shadow .25s ease;box-shadow:0 10px 24px rgba(76,108,85,.18)}
+.button:hover,button:hover{filter:brightness(1.03);transform:translateY(-1px)}
+.button:active,button:active{transform:translateY(1px) scale(.99)}
+.plaza-greeting .button,.intro-controls .button{background:#5c8a69;color:#fff}
+#start{margin-top:16px;background:linear-gradient(180deg,#6e9d7b,#547e60)}
+#start:hover{background:linear-gradient(180deg,#78a886,#5b8867)}
+.playing .plaza-greeting{opacity:0;transform:translateY(16px) scale(.98);filter:blur(4px);pointer-events:none}
+.playing .intro-stage{align-items:center}
+.playing .intro-content{padding:0}
+#intro-video{display:block;width:100%;max-height:76svh;background:#111;border-radius:24px;margin:16px auto 0;box-shadow:0 18px 46px rgba(0,0,0,.26);border:5px solid rgba(255,249,232,.95);filter:brightness(1.1) saturate(1.08) contrast(1.02);transition:opacity .45s ease,transform .45s ease,filter .35s ease}
+#intro-video[hidden]{display:none}
+.intro-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px}
+.intro-controls [hidden]{display:none}
+#replay,#mute,#enter-story{background:linear-gradient(180deg,#699374,#50745a)}
+#enter-story.ready{background:linear-gradient(180deg,#e6a6b6,#cb798d);color:#fff;animation:button-rise .5s ease both}
+#sound-status{color:#4e3f2f;background:rgba(255,249,232,.92);border-radius:14px;padding:8px 14px;display:inline-block;margin-top:10px;box-shadow:0 8px 18px rgba(73,59,37,.08)}
+#sound-status:empty{display:none}
+.leaving .intro-stage{opacity:0;filter:saturate(1.05) brightness(1.04)}
+@keyframes arrive{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes button-rise{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:600px){.welcome-page .intro-stage{padding:14px}.plaza-greeting{padding:20px 18px;border-radius:30px}.intro-content{padding-bottom:3vh}#intro-video{border-radius:18px}}
+@media(prefers-reduced-motion:reduce){.intro-content,.plaza-greeting,.button,button,#intro-video{animation:none;transition:none}}
+
+.playing .plaza-greeting{position:absolute;inset:auto;visibility:hidden}
